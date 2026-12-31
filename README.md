@@ -33,3 +33,8 @@ ujust toggle-dash-to-dock
 gsettings set org.gnome.desktop.wm.preferences mouse-button-modifier '<Alt>'
 gsettings set org.gnome.desktop.wm.preferences resize-with-right-button true
 ```
+
+## ProtonUp-QT
+```bash
+flatpak install flathub net.davidotek.pupgui2
+```
