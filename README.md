@@ -5,10 +5,10 @@ Run Bluetooth fix
 sudo bash bazzite-bluetooth-fix.sh
 
 
-gigabyte out the box bazzite Sleep fix  
+Gigabyte out the box bazzite sleep fix  
 ujust _toggle-gigabyte-wake-fix
 
 
-Alternate custom sleep fix  
+Run Alternate custom sleep fix  
 sudo bash bazzite-sleep-fix.sh
 
