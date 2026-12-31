@@ -1,16 +1,14 @@
 # GamePC-Fixes
 Fixes to get my gaming PC fully working how I like it
 
-Run Bluetooth fix  
-sudo bash bazzite-bluetooth-fix.sh
+##Bluetooth fix##
+curl -fsSL 'https://raw.githubusercontent.com/mparry96/GamePC-Fixes/main/Bazzite%20Fixes/bazzite-bluetooth-fix.sh' | sudo bash
 
-
-Gigabyte out the box bazzite sleep fix  
+##Gigabyte out the box sleep fix##
 ujust _toggle-gigabyte-wake-fix
 
-
 Run Alternate custom sleep fix  
-sudo bash bazzite-sleep-fix.sh
+curl -fsSL 'https://raw.githubusercontent.com/mparry96/GamePC-Fixes/main/Bazzite%20Fixes/bazzite-sleep-fix.sh' | sudo bash
 
 
 Install Dash to dock extention  
