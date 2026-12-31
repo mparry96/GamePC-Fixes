@@ -1,4 +1,4 @@
-# GamePC-Fixes
+# GamePC-Fixes for Bazzite
 Fixes to get my gaming PC fully working how I like it.
 
 ## Bluetooth fix
